@@ -2,7 +2,7 @@
 
 | ID     | Historia de Usuario | Responsable |
 |--------|------------------------------------------------|-----|
-| [HU001](HU001) | Registrar Asistente  | ? |
+| [HU001](HU001) | Registrar Asistente  | Johan Gomez |
 | [HU002](HU002) | Registrar Responsable   | ? |   
 | [HU003](HU003) | Registrar Asistencia | ? |
 | [HU004](HU004) | Registrar Colaborador  | ? |
