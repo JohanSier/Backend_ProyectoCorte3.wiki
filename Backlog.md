@@ -1,9 +1,9 @@
 ### Product Backlog 
 
-| ID     | Historia de Usuario | PHU | Responsable |
-|--------|------------------------------------------------|-----|-------------|
+| ID     | Historia de Usuario | PHU | 
+|--------|------------------------------------------------|-----|
 | [HU001](HU001) | a| S | Hernán Rodríguez|
-| [HU002](HU002) | | S | Hernán Rodríguez  |             |
+| [HU002](HU002) | | S | Hernán Rodríguez  |         
 | [HU004](HU004) | C | L | Johan Sierra |
 | [HU008](HU008) | R  | M | Johan Sierra |
 | [HU009](HU009) | C| S | Hernán Rodríguez |
