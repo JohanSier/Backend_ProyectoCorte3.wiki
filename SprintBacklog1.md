@@ -1,6 +1,6 @@
 ### Sprint Backlog 1
 
-| ID     | Historia de Usuario | PHU | Responsable |
+| ID     | Historia de Usuario | Responsable |
 |--------|------------------------------------------------|-----|-------------|
 | [HU001](HU001) | Registrar Asistente  | ? | |
 | [HU002](HU002) | Registrar Responsable   | ? | |    
