@@ -1,3 +1,3 @@
 #### ANALISIS ####
 + [Backlog](Backlog)
-+ [Backlog Sprint  1](SprintBacklog1)
++ [Sprint Backlog 1](SprintBacklog1)
