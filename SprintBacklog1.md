@@ -8,6 +8,3 @@
 | [HU004](HU004) | Crear pedido asociado a una mesa | L | Johan Sierra |
 | [HU005](HU005) | Crear pedido asociado a una mesa | L | Johan Sierra |
 
-## HU Pivote
-
-<img width="549" height="370" alt="Shot 2026-04-20 a la(s) 10 32 16 p m" src="https://github.com/user-attachments/assets/3819302e-4dee-41fe-89e5-dca3e0c85b3d" />
