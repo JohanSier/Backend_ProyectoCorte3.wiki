@@ -24,7 +24,7 @@
 | asistente_id | BIGINT (FK) - long| Referencia al asistente (proviene de HU Registrar Asistente) |
 | fecha | DATE - LocalDate | Fecha en la que se registra la asistencia |
 | tipo_servicio | ENUM('DESAYUNO','ALMUERZO') - enum | Tipo de servicio recibido |
-| observaciones | VARCHAR(255) - string | Comentarios opcionales |
+| observaciones | VARCHAR(255) - String | Comentarios opcionales |
 | usuario_creacion | VARCHAR(100) o BIGINT - String o long | Usuario que registra la asistencia |
 | fecha_creacion | TIMESTAMP - LocalDateTime| Fecha y hora de creación del registro |
 | estado | BOOLEAN o ENUM('ACTIVO','ELIMINADO') - boolean o enum | Estado lógico del registro |
