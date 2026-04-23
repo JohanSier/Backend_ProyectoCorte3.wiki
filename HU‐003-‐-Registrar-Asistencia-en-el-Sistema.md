@@ -20,14 +20,14 @@
 
 | Campo | Tipo | Descripción |
 |------|------|-------------|
-| id_asistencia | BIGINT (PK) | Identificador único de la asistencia |
-| asistente_id | BIGINT (FK) | Referencia al asistente (proviene de HU Registrar Asistente) |
-| fecha | DATE | Fecha en la que se registra la asistencia |
-| tipo_servicio | ENUM('DESAYUNO','ALMUERZO') | Tipo de servicio recibido |
-| observaciones | VARCHAR(255) | Comentarios opcionales |
-| usuario_creacion | VARCHAR(100) o BIGINT | Usuario que registra la asistencia |
-| fecha_creacion | TIMESTAMP | Fecha y hora de creación del registro |
-| estado | BOOLEAN o ENUM('ACTIVO','ELIMINADO') | Estado lógico del registro |
+| id_asistencia | BIGINT (PK) - long | Identificador único de la asistencia |
+| asistente_id | BIGINT (FK) - long| Referencia al asistente (proviene de HU Registrar Asistente) |
+| fecha | DATE - LocalDate | Fecha en la que se registra la asistencia |
+| tipo_servicio | ENUM('DESAYUNO','ALMUERZO') - enum | Tipo de servicio recibido |
+| observaciones | VARCHAR(255) - string | Comentarios opcionales |
+| usuario_creacion | VARCHAR(100) o BIGINT - String o long | Usuario que registra la asistencia |
+| fecha_creacion | TIMESTAMP - LocalDateTime| Fecha y hora de creación del registro |
+| estado | BOOLEAN o ENUM('ACTIVO','ELIMINADO') - boolean o enum | Estado lógico del registro |
 
 ---
 
