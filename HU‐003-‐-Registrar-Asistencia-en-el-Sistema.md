@@ -14,9 +14,9 @@
 
 ---
 
-## 🧱 Variables / Modelo de Datos Asociado
+##  Variables / Modelo de Datos Asociado
 
-### 🔹 Entidad: Asistencia
+###  Entidad: Asistencia
 
 | Campo | Tipo | Descripción |
 |------|------|-------------|
@@ -31,14 +31,6 @@
 
 ---
 
-### 🔹 Entidad relacionada: Asistente (referencia)
-
-| Campo | Tipo | Uso en esta historia |
-|------|------|---------------------|
-| id_asistente | BIGINT | Identificación del asistente |
-| estado | ENUM('ACTIVO','INACTIVO') | Validar si puede recibir asistencia |
-
----
 
 ### **Tabla INVEST:**
 |Audita:| |
