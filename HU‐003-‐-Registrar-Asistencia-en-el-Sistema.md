@@ -40,14 +40,6 @@
 
 ---
 
-### 🔒 Restricción clave (OBLIGATORIA)
-
-```sql
-UNIQUE (asistente_id, fecha, tipo_servicio)
-
-
----
-
 ### **Tabla INVEST:**
 |Audita:| |
 | Característica | ¿Cumple? | Justificación |
@@ -58,3 +50,11 @@ UNIQUE (asistente_id, fecha, tipo_servicio)
 | **E** - Estimable | | |
 | **S** - Corta | | |
 | **T** - Testeable | | |
+
+---
+
+### 🔒 Restricción clave (OBLIGATORIA)
+
+```sql
+UNIQUE (asistente_id, fecha, tipo_servicio)
+
