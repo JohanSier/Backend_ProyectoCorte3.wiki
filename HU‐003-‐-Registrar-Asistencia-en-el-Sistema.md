@@ -44,17 +44,11 @@
 |Audita:| |
 | Característica | ¿Cumple? | Justificación |
 |----------------|----------|---------------|
-| **I** - Independiente | | |
-| **N** - Negociable | | |
-| **V** - Valiosa | | |
-| **E** - Estimable | | |
-| **S** - Corta | | |
-| **T** - Testeable | | |
+| **I** - Independiente |              |        |
+| **N** - Negociable |           |         |
+| **V** - Valiosa |         |     |
+| **E** - Estimable |      |        |
+| **S** - Corta |      |        |
+| **T** - Testeable |       |        |
 
----
-
-### 🔒 Restricción clave (OBLIGATORIA)
-
-```sql
-UNIQUE (asistente_id, fecha, tipo_servicio)
 
