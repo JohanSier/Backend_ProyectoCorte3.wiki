@@ -45,7 +45,8 @@
 
 ---
 
-## 🧩 Sprint Backlog - HU-003: Registrar asistencia en el sistema (Equipo Junior)
+
+## Sprint Backlog - HU-003: Registrar asistencia en el sistema
 
 | ID | Tarea | Descripción | Tipo | Responsable | Estimación (horas) | Estado |
 |----|------|------------|------|-------------|--------------------|--------|
@@ -65,3 +66,8 @@
 | SB-014 | Pruebas unitarias | Validar lógica del servicio | QA | | 5h | Pendiente |
 | SB-015 | Pruebas de integración | Probar endpoint completo | QA | | 4h | Pendiente |
 | SB-016 | Documentación básica | Explicar endpoint y uso | Backend | | 2h | Pendiente |
+| SB-017 | Crear formulario asistencia | Formulario para seleccionar asistente(s) y servicio | Frontend | | 5h | Pendiente |
+| SB-018 | Consumo API | Conectar frontend con endpoint `/asistencias` | Frontend | | 4h | Pendiente |
+| SB-019 | Manejo de respuestas | Mostrar mensajes de éxito o error | Frontend | | 3h | Pendiente |
+| SB-020 | Validaciones frontend | Validar campos antes de enviar | Frontend | | 3h | Pendiente |
+| SB-021 | Pruebas frontend | Validar flujo completo desde UI | QA | | 4h | Pendiente |
