@@ -33,14 +33,14 @@
 
 
 ### **Tabla INVEST:**
-|Audita:| |
-| Característica | ¿Cumple? | Justificación |
-|----------------|----------|---------------|
-| **I** - Independiente |              |        |
-| **N** - Negociable |           |         |
-| **V** - Valiosa |         |     |
-| **E** - Estimable |      |        |
-| **S** - Corta |      |        |
-| **T** - Testeable |       |        |
+
+| Característica | ¿Cumple? | Justificación | Auditado por: |
+|----------------|----------|---------------|---------------|
+| **I** - Independiente | | | |
+| **N** - Negociable | | | |
+| **V** - Valiosa | | | |
+| **E** - Estimable | | | |
+| **S** - Corta | | | |
+| **T** - Testeable | | | |
 
 
