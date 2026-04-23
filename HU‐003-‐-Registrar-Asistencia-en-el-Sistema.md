@@ -14,13 +14,47 @@
 
 ---
 
-### **Tabla INVEST:**
+## 🧱 Variables / Modelo de Datos Asociado
 
+### 🔹 Entidad: Asistencia
+
+| Campo | Tipo | Descripción |
+|------|------|-------------|
+| id_asistencia | BIGINT (PK) | Identificador único de la asistencia |
+| asistente_id | BIGINT (FK) | Referencia al asistente (proviene de HU Registrar Asistente) |
+| fecha | DATE | Fecha en la que se registra la asistencia |
+| tipo_servicio | ENUM('DESAYUNO','ALMUERZO') | Tipo de servicio recibido |
+| observaciones | VARCHAR(255) | Comentarios opcionales |
+| usuario_creacion | VARCHAR(100) o BIGINT | Usuario que registra la asistencia |
+| fecha_creacion | TIMESTAMP | Fecha y hora de creación del registro |
+| estado | BOOLEAN o ENUM('ACTIVO','ELIMINADO') | Estado lógico del registro |
+
+---
+
+### 🔹 Entidad relacionada: Asistente (referencia)
+
+| Campo | Tipo | Uso en esta historia |
+|------|------|---------------------|
+| id_asistente | BIGINT | Identificación del asistente |
+| estado | ENUM('ACTIVO','INACTIVO') | Validar si puede recibir asistencia |
+
+---
+
+### 🔒 Restricción clave (OBLIGATORIA)
+
+```sql
+UNIQUE (asistente_id, fecha, tipo_servicio)
+
+
+---
+
+### **Tabla INVEST:**
+|Audita:| |
 | Característica | ¿Cumple? | Justificación |
 |----------------|----------|---------------|
-| **I** - Independent | Sí |  |
-| **N** - Negotiable | Sí |  |
-| **V** - Valuable | Sí | Permite el control diario del servicio (núcleo del sistema) |
-| **E** - Estimable | Sí | Funcionalidad clara con reglas definidas |
-| **S** - Small | Sí | 8 puntos, implementable en un sprint corto |
-| **T** - Testable | Sí | Validable mediante escenarios Gherkin |
+| **I** - Independiente | | |
+| **N** - Negociable | | |
+| **V** - Valiosa | | |
+| **E** - Estimable | | |
+| **S** - Corta | | |
+| **T** - Testeable | | |
