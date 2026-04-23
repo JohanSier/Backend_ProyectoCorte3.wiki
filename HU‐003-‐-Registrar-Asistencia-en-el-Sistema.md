@@ -43,4 +43,25 @@
 | **S** - Corta | | | |
 | **T** - Testeable | | | |
 
+---
 
+## 🧩 Sprint Backlog - HU-003: Registrar asistencia en el sistema (Equipo Junior)
+
+| ID | Tarea | Descripción | Tipo | Responsable | Estimación (horas) | Estado |
+|----|------|------------|------|-------------|--------------------|--------|
+| SB-001 | Crear entidad Asistencia | Crear clase `Asistencia` con atributos y anotaciones JPA | Backend | | 4h | Pendiente |
+| SB-002 | Crear enum TipoServicio | Crear ENUM DESAYUNO / ALMUERZO | Backend | | 1h | Pendiente |
+| SB-003 | Crear tabla en BD | Crear tabla manual o por JPA | Backend | | 3h | Pendiente |
+| SB-004 | Restricción UNIQUE | Implementar restricción contra duplicados | Backend | | 2h | Pendiente |
+| SB-005 | Crear repositorio | JpaRepository básico | Backend | | 2h | Pendiente |
+| SB-006 | Crear servicio base | Método para registrar asistencia | Backend | | 4h | Pendiente |
+| SB-007 | Validar asistente activo | Consultar y validar estado del asistente | Backend | | 3h | Pendiente |
+| SB-008 | Validar duplicados | Verificar si ya existe registro | Backend | | 3h | Pendiente |
+| SB-009 | Validar fecha | Evitar fechas futuras | Backend | | 2h | Pendiente |
+| SB-010 | Validar servicio abierto | Validar estado del servicio | Backend | | 3h | Pendiente |
+| SB-011 | Crear endpoint REST | Endpoint POST `/asistencias` | Backend | | 4h | Pendiente |
+| SB-012 | Registro masivo | Permitir lista de asistentes | Backend | | 4h | Pendiente |
+| SB-013 | Manejo de errores | Excepciones y mensajes claros | Backend | | 3h | Pendiente |
+| SB-014 | Pruebas unitarias | Validar lógica del servicio | QA | | 5h | Pendiente |
+| SB-015 | Pruebas de integración | Probar endpoint completo | QA | | 4h | Pendiente |
+| SB-016 | Documentación básica | Explicar endpoint y uso | Backend | | 2h | Pendiente |
