@@ -50,11 +50,11 @@
 
 | ID | Tarea | Descripción | Tipo | Responsable | Estimación (horas) | Estado |
 |----|------|------------|------|-------------|--------------------|--------|
-| "SB-001" | Crear entidad Asistencia | Crear clase `Asistencia` con atributos y anotaciones JPA | Backend | | 4h | Pendiente |
-| SB-002 | Crear enum TipoServicio | Crear ENUM DESAYUNO / ALMUERZO | Backend | | 1h | Pendiente |
-| SB-003 | Crear tabla en BD | Crear tabla manual o por JPA | Backend | | 3h | Pendiente |
-| SB-004 | Restricción UNIQUE | Implementar restricción contra duplicados | Backend | | 2h | Pendiente |
-| SB-005 | Crear repositorio | JpaRepository básico | Backend | | 2h | Pendiente |
+| SB-001    | Crear entidad Asistencia | Crear clase `Asistencia` con atributos y anotaciones JPA | Backend | | 4h | Pendiente |
+| SB-002    | Crear enum TipoServicio | Crear ENUM DESAYUNO / ALMUERZO | Backend | | 1h | Pendiente |
+| SB-003    | Crear tabla en BD | Crear tabla manual o por JPA | Backend | | 3h | Pendiente |
+| SB-004    | Restricción UNIQUE | Implementar restricción contra duplicados | Backend | | 2h | Pendiente |
+| SB-005    | Crear repositorio | JpaRepository básico | Backend | | 2h | Pendiente |
 | SB-006 | Crear servicio base | Método para registrar asistencia | Backend | | 4h | Pendiente |
 | SB-007 | Validar asistente activo | Consultar y validar estado del asistente | Backend | | 3h | Pendiente |
 | SB-008 | Validar duplicados | Verificar si ya existe registro | Backend | | 3h | Pendiente |
