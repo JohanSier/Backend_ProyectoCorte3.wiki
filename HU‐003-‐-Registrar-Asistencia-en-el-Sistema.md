@@ -48,7 +48,7 @@
 
 ## Sprint Backlog - HU-003: Registrar asistencia en el sistema
 
-| ID | Tarea | Descripción | Tipo | Responsable | Estimación (horas) | Estado |
+| ID | Tarea | Descripción | Tipo | Responsable | Estimación (horas) | Estado-CHECKLIST|
 |----|------|------------|------|-------------|--------------------|--------|
 | SB-001 | Crear entidad Asistencia | Crear clase `Asistencia` con atributos y anotaciones JPA | Backend | | 4h | Pendiente |
 | SB-002 | Crear enum TipoServicio | Crear ENUM DESAYUNO / ALMUERZO | Backend | | 1h | Pendiente |
