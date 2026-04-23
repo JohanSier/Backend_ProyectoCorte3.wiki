@@ -1,8 +1,8 @@
-### **HUF-002: Registrar asistencia en el sistema**
+### **HUF-003: Registrar asistencia en el sistema**
 
 | Campo | Contenido |
 |-------|-----------|
-| **ID** | HUF-002 |
+| **ID** | HUF-003 |
 | **Título** | Registrar asistencia en el sistema |
 | **Descripción** | Como personal o voluntario del comedor comunitario, quiero registrar la asistencia de uno o varios asistentes activos indicando el tipo de servicio (desayuno o almuerzo) y la fecha, para llevar el control diario de las personas que hacen uso del servicio. |
 | **Tipo** | Funcional |
