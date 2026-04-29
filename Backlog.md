@@ -2,11 +2,11 @@
 
 | ID     | Historia de Usuario | PHU | 
 |--------|------------------------------------------------|-----|
-| [HU001](HU001) | Registrar Asistente  | ? |
-| [HU002](HU002) | Registrar Responsable   | ? |     
-| [HU003](HU003) | Registrar Asistencia | ? | 
-| [HU004](HU004) | Registrar Ayuda  | ? | 
-| [HU005](HU005) | Registrar Colaborador  | ? | 
+| [HU001](HU001) | Registrar Asistente  | Camilo |
+| [HU002](HU002) | Registrar Responsable   | Sebastian Daza |     
+| [HU003](HU003) | Registrar Asistencia | Johan Gomez | 
+| [HU004](HU004) | Registrar Ayuda  | Johan Sierra | 
+| [HU005](HU005) | Registrar Colaborador  | Cristian Ardila | 
 | [HU006](HU006) | Listar Asistentes Activos | ? | 
 | [HU007](HU007) | Listar por Edades | ? | 
 | [HU008](HU008) | Buscar asistente | ? | 
