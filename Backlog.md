@@ -2,7 +2,7 @@
 
 | ID     | Historia de Usuario | PHU | 
 |--------|------------------------------------------------|-----|
-| [HU001](HU001) | Registrar Asistente  | Camilo |
+| [HU001](HU001) | Registrar Asistente  | Julian Peréz |
 | [HU002](HU002) | Registrar Responsable   | Sebastian Daza |     
 | [HU003](HU003) | Registrar Asistencia | Johan Gomez | 
 | [HU004](HU004) | Registrar Ayuda  | Johan Sierra | 
